@@ -31,8 +31,6 @@ async def create_db_and_tables():
     async with database.engine.begin() as conn:
         await conn.run_sync(database.Base.metadata.create_all)
 
-
-
 # database.Base.metadata.create_all(bind=database.engine)
 
 app = FastAPI()
