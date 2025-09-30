@@ -37,6 +37,10 @@ async def create_db_and_tables():
 
 app = FastAPI()
 
+@app.get("/api/user")
+async def get_user():
+    return {"name": "Bhagwati"} # The user name will be replaced with dynamic user
+
 @app.on_event("startup")
 async def startup_event():
     await create_db_and_tables()

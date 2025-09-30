@@ -14,6 +14,7 @@ import Settings from "./views/profileSettings.vue";
 import ChatbotView from "./components/chatbot/chatbotview.vue"; // Ensure this path is correct
 import CostAnalytics from "./components/PurchaseHistory/CostDashboard.vue";
 import Analytics from "./components/analytics/Analytics.vue";
+import MessageGenerator from './views/MessageGenerator.vue';
 
 import TermsAndPrivacy from "./views/TermsAndPrivacy.vue";
 import { useToast } from "vue-toastification";
@@ -24,7 +25,7 @@ const routes = [
   // Public routes
   { path: "/", component: LoginPage },
   { path: "/signup", component: BasicSignupPage },
-
+  { path: '/message-generator', component: MessageGenerator },
   // { path: '/', component: PublicView },
 
   {
